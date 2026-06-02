@@ -27,7 +27,7 @@ export default function RootLayout({
         </main>
         <footer className="border-t py-4 text-center text-xs text-muted-foreground bg-muted/20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            &copy; {new Date().getFullYear()} LeaveFlow. All rights reserved. Built for enterprise efficiency.
+            &copy; {new Date().getFullYear()} LeaveFlow. All rights reserved.
           </div>
         </footer>
       </body>
