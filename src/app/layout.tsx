@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'LeaveFlow - Leave Management System',
-  description: 'An enterprise-grade Leave Management System built with Next.js and SQLite.',
+  description: 'An enterprise-grade Leave Management System.',
 };
 
 export default function RootLayout({
